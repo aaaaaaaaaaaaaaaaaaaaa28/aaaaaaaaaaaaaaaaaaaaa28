@@ -14,4 +14,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-![Uploading 6054de7a4a4ef63f936792a8c37c018d.gif…]()
+<img width="500" height="525" alt="6054de7a4a4ef63f936792a8c37c018d" src="https://github.com/user-attachments/assets/ac4b9f4b-3c0d-468d-938a-4c1144b7f5b4" />
+
